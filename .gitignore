@@ -1,0 +1,11 @@
+# Never upload these
+data/
+reports/
+__pycache__/
+*.pyc
+.env
+*.json
+!requirements.txt
+
+# Mac system files
+.DS_Store
